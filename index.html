@@ -39,6 +39,7 @@
     </section>
     <section>
       <h2>Монеты за старание</h2>
+      <canvas id="coin-canvas" width="60" height="60" role="img" aria-label="Вращающаяся монета"></canvas><br>
       <button type="button" id="get-coin">Получить монету</button>
       <span>Монет: <output id="coin-count" aria-live="polite">0</output></span>
       <audio id="coin-sound" preload="auto" src="Ting Coins.wav"></audio>
@@ -46,7 +47,10 @@
     <aside>
       <h2>Приметы вредного зверя</h2>
       <figure>
-        <img class="beast-image" src="typical.png" alt="Типичный вредный зверь">
+        <picture>
+          <source media="(max-width: 600px)" srcset="typical-low-res.png">
+          <img class="beast-image" src="typical.png" alt="Типичный вредный зверь">
+        </picture>
         <figcaption><strong>Так выглядит типичный вредный зверь.</strong></figcaption>
       </figure>
       <dl>
@@ -77,7 +81,14 @@
         <li>Записывать вопросы по новой теме.</li>
         <li>Практиковаться сначала на небольших примерах.</li>
         <li>Оставлять время на отдых.</li>
+        <li>Вести список дедлайнов.</li>
       </ul>
+      <h3>Пример списка дедлайнов</h3>
+      <ul>
+        <li><time datetime="--12-01">1 декабря</time> в <time datetime="11:10">11:10</time> — контрольная по асимптотическим методам.</li>
+        <li><time datetime="--03-03">3 марта</time> — загрузка отчёта по ДЗ 2.</li>
+      </ul>
+      <p>Всего дедлайнов: <data value="2">2</data>.</p>
     </section>
   </main>
   <hr>
