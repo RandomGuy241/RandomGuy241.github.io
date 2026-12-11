@@ -92,3 +92,22 @@ button {
   font-family: Arial, sans-serif;
   font-size: 1em;
 }
+
+details {
+  margin: 16px 0;
+}
+
+summary {
+  cursor: pointer;
+  color: #59466f;
+  font-weight: bold;
+}
+
+figure {
+  margin: 16px 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}

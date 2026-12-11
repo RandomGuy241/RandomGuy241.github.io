@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
   <title>Частые вопросы</title>
 </head>
 <body>
@@ -15,10 +16,24 @@
     <a href="faq.html">Частые вопросы</a>
   </nav>
   <main>
-    <p>hello FAQ</p>
+    <details>
+      <summary>Как обычно выглядит вредный зверь?</summary>
+      <figure>
+        <img src="typical.png" alt="Типичный вредный зверь">
+        <figcaption>Типичный вредный зверь</figcaption>
+      </figure>
+    </details>
+    <details id="beast-question">
+      <summary>Как понять, вредный ли я зверь?</summary>
+      <p>Ты усердно учишься?</p>
+      <button type="button" id="answer-yes">Да</button>
+      <button type="button" id="answer-no">Нет</button>
+      <div id="answer" aria-live="polite"></div>
+    </details>
   </main>
   <footer>
     <p><a href="index.html">Вернуться на главную</a></p>
   </footer>
+  <script src="faq.js"></script>
 </body>
 </html>
