@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Обратная связь</title>
 </head>
 <body>
@@ -13,8 +14,59 @@
     <a href="feedback.html">Обратная связь</a>
   </nav>
   <main>
+    <h2>Поделитесь впечатлением</h2>
+    <p>Эта форма учебная: после проверки полей страница обновится, сообщение никуда не отправится.</p>
+    <form action="feedback.html" method="get">
+      <fieldset>
+        <legend>О вас</legend>
+        <p>
+          <label for="visitor">Как к вам обращаться?</label><br>
+          <input type="text" id="visitor" required>
+        </p>
+        <p>
+          <label for="email">Электронная почта</label><br>
+          <input type="email" id="email" required>
+        </p>
+      </fieldset>
 
+      <fieldset>
+        <legend>О странице</legend>
+        <p>
+          <label for="topic">Что вы посмотрели?</label><br>
+          <select id="topic" name="topic">
+            <optgroup label="На главной">
+              <option value="study">Рассказ об учёбе</option>
+              <option value="schedule">Пример учебного дня</option>
+            </optgroup>
+            <optgroup label="Весь сайт">
+              <option value="site">Сайт целиком</option>
+            </optgroup>
+          </select>
+        </p>
+        <p>Насколько легко было найти нужную информацию?</p>
+        <input type="radio" id="easy" name="navigation" value="easy">
+        <label for="easy">Легко</label><br>
+        <input type="radio" id="average" name="navigation" value="average">
+        <label for="average">Пришлось поискать</label><br>
+        <input type="radio" id="hard" name="navigation" value="hard">
+        <label for="hard">Было сложно</label>
+        <p>
+          <input type="checkbox" id="return" name="return" value="yes">
+          <label for="return">Я бы ещё раз заглянул на страницу</label>
+        </p>
+        <p>
+          <label for="message">Что можно улучшить?</label><br>
+          <textarea id="message" rows="5" cols="35" required></textarea>
+        </p>
+      </fieldset>
+      <p>
+        <button type="submit">Проверить форму</button>
+        <button type="reset">Очистить</button>
+      </p>
+    </form>
   </main>
-  <footer></footer>
+  <footer>
+    <p><a href="index.html">Вернуться на главную</a></p>
+  </footer>
 </body>
 </html>
