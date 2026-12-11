@@ -1,0 +1,94 @@
+body {
+  max-width: 860px;
+  margin: 24px auto;
+  padding: 0 16px;
+  background-color: #e8e2f1;
+  color: #342b45;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+header, nav, main, footer {
+  padding: 16px 24px;
+}
+
+header {
+  background-color: #59466f;
+  color: #fffaf0;
+  border-radius: 12px 12px 0 0;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  background-color: #d6c9e3;
+}
+
+nav a {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+main {
+  background-color: #fffaf1;
+}
+
+footer {
+  background-color: #d6c9e3;
+  border-radius: 0 0 12px 12px;
+}
+
+h2, h3, h4, h5, h6 {
+  color: #59466f;
+}
+
+a {
+  color: #593f79;
+}
+
+a:hover {
+  color: #a44f6f;
+}
+
+a:focus, input:focus, select:focus, textarea:focus, button:focus {
+  outline: 2px solid #865c98;
+  outline-offset: 2px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #c8b7d4;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #ede3f2;
+}
+
+fieldset {
+  border: 1px solid #c8b7d4;
+  margin-bottom: 16px;
+}
+
+input, select, textarea, button {
+  max-width: 100%;
+  font: inherit;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.try-again {
+  font-family: Arial, sans-serif;
+  font-size: 1em;
+}
