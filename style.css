@@ -111,3 +111,8 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+.beast-image {
+  width: 256px;
+}
+
