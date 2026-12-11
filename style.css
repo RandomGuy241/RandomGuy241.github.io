@@ -72,11 +72,14 @@ th {
 }
 
 fieldset {
+  min-width: 0;
+  box-sizing: border-box;
   border: 1px solid #7662c7;
   margin-bottom: 16px;
 }
 
 input, select, textarea, button {
+  box-sizing: border-box;
   max-width: 100%;
   font: inherit;
 }
