@@ -2,8 +2,8 @@ body {
   max-width: 860px;
   margin: 24px auto;
   padding: 0 16px;
-  background-color: #e8e2f1;
-  color: #342b45;
+  background-color: #0c0032;
+  color: #f4f1ff;
   font-family: Georgia, serif;
   font-size: 18px;
   line-height: 1.6;
@@ -14,8 +14,8 @@ header, nav, main, footer {
 }
 
 header {
-  background-color: #59466f;
-  color: #fffaf0;
+  background-color: #240090;
+  color: #ffffff;
   border-radius: 12px 12px 0 0;
 }
 
@@ -27,32 +27,32 @@ nav {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 20px;
-  background-color: #d6c9e3;
+  background-color: #190061;
 }
 
 main {
-  background-color: #fffaf1;
+  background-color: #282828;
 }
 
 footer {
-  background-color: #d6c9e3;
+  background-color: #190061;
   border-radius: 0 0 12px 12px;
 }
 
 h2, h3, h4, h5, h6 {
-  color: #59466f;
+  color: #ddd5ff;
 }
 
 a {
-  color: #593f79;
+  color: #d6ccff;
 }
 
 a:hover {
-  color: #a44f6f;
+  color: #ffffff;
 }
 
 a:focus, input:focus, select:focus, textarea:focus, button:focus {
-  outline: 2px solid #865c98;
+  outline: 2px solid #b9a7ff;
   outline-offset: 2px;
 }
 
@@ -62,17 +62,17 @@ table {
 }
 
 th, td {
-  border: 1px solid #c8b7d4;
+  border: 1px solid #7662c7;
   padding: 8px;
   text-align: left;
 }
 
 th {
-  background-color: #ede3f2;
+  background-color: #240090;
 }
 
 fieldset {
-  border: 1px solid #c8b7d4;
+  border: 1px solid #7662c7;
   margin-bottom: 16px;
 }
 
@@ -82,6 +82,10 @@ input, select, textarea, button {
 }
 
 button {
+  background-color: #3500d3;
+  color: #ffffff;
+  border: 1px solid #b9a7ff;
+  border-radius: 4px;
   padding: 6px 12px;
   cursor: pointer;
 }
@@ -97,7 +101,7 @@ details {
 
 summary {
   cursor: pointer;
-  color: #59466f;
+  color: #ddd5ff;
   font-weight: bold;
 }
 
@@ -114,6 +118,32 @@ img {
   width: 256px;
 }
 
+
+/* Текущая страница остаётся выделенной при наведении. */
+nav > a[aria-current="page"] {
+  font-weight: bold;
+  color: #ffffff !important;
+}
+
+input[type="email"] {
+  border: 1px solid #7662c7;
+}
+
+main h2::first-letter {
+  font-weight: bold;
+}
+
+h3 + ul {
+  list-style-type: circle;
+}
+
+button {
+  position: relative;
+}
+
+button:active {
+  top: 1px;
+}
 
 @media (max-width: 600px) {
   body {
@@ -141,4 +171,9 @@ img {
   textarea {
     box-sizing: border-box;
   }
+}
+
+mark {
+  background-color: #d6ccff;
+  color: #0c0032;
 }

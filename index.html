@@ -6,13 +6,17 @@
   <meta name="description" content="Небольшой рассказ об учёбе в ВШЭ">
   <link rel="stylesheet" href="style.css">
   <title>Я — студент ВШЭ</title>
+  <style>
+    #coin-count { font-weight: bold; color: #e7d99f; }
+    #coin-canvas { vertical-align: middle; }
+  </style>
 </head>
 <body>
   <header id="top">
     <h1>Кто не учится, тот, должно быть, вредный зверь</h1>
   </header>
   <nav>
-    <a href="index.html">Главная</a>
+    <a href="index.html" aria-current="page">Главная</a>
     <a href="feedback.html">Обратная связь</a>
     <a href="faq.html">Частые вопросы</a>
   </nav>
@@ -51,7 +55,7 @@
           <source media="(max-width: 600px)" srcset="typical-low-res.png">
           <img class="beast-image" src="typical.png" alt="Типичный вредный зверь">
         </picture>
-        <figcaption><strong>Так выглядит типичный вредный зверь.</strong></figcaption>
+        <figcaption style="margin-top: 4px;"><strong>Так выглядит типичный вредный зверь.</strong></figcaption>
       </figure>
       <dl>
         <dt>Любимое занятие</dt>
@@ -88,7 +92,7 @@
         <li><time datetime="--12-01">1 декабря</time> в <time datetime="11:10">11:10</time> — контрольная по асимптотическим методам.</li>
         <li><time datetime="--03-03">3 марта</time> — загрузка отчёта по ДЗ 2.</li>
       </ul>
-      <p>Всего дедлайнов: <data value="2">2</data>.</p>
+      <p>Всего дедлайнов: <data value="2" style="font-weight: bold;">2</data>.</p>
     </section>
   </main>
   <hr>
