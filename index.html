@@ -2,19 +2,89 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <title>Я - студент ВШЭ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Небольшой рассказ об учёбе в ВШЭ">
+  <title>Я — студент ВШЭ</title>
 </head>
 <body>
-  <header>
-    <h1>Я - студент ВШЭ</h1>
+  <header id="top">
+    <h1>Я — студент ВШЭ</h1>
   </header>
   <nav>
     <a href="index.html">Главная</a>
     <a href="feedback.html">Обратная связь</a>
   </nav>
   <main>
-    <p>hello world</p>
+    <section>
+      <h2>Учёба в Вышке</h2>
+      <article>
+        <h3>Как проходят занятия</h3>
+        <p>Учёба в <abbr title="Высшая школа экономики">ВШЭ</abbr> состоит из лекций, семинаров и самостоятельной работы. На лекциях я знакомлюсь с новыми темами, а на семинарах пробую применять их на практике.</p>
+        <p>Мне помогает простой порядок: сначала разобраться в примере, затем выполнить задание самостоятельно и <strong>проверить результат</strong>. Если что-то не получается, можно вернуться к материалам и попробовать ещё раз.</p>
+        <h4>Практика по веб-программированию</h4>
+        <p>На занятиях я узнаю, как устроены веб-страницы. <mark>HTML задаёт структуру страницы</mark>, а CSS помогает её оформить.</p>
+        <!-- Простая схема создана для этой страницы. -->
+        <figure>
+          <svg width="360" height="150" viewBox="0 0 360 150" role="img" aria-labelledby="study-image-title" xmlns="http://www.w3.org/2000/svg">
+            <title id="study-image-title">От идеи к веб-странице</title>
+            <rect x="10" y="40" width="95" height="60" rx="8" fill="#d9eaf7" stroke="#315c7d" />
+            <rect x="133" y="40" width="95" height="60" rx="8" fill="#e2f1e4" stroke="#426c49" />
+            <rect x="255" y="40" width="95" height="60" rx="8" fill="#fff0cf" stroke="#8c6b29" />
+            <text x="57" y="75" text-anchor="middle">Идея</text>
+            <text x="180" y="75" text-anchor="middle">HTML</text>
+            <text x="302" y="75" text-anchor="middle">Страница</text>
+            <path d="M105 70h28 M228 70h27" stroke="#333" stroke-width="2" />
+          </svg>
+          <figcaption>От идеи к первой веб-странице.</figcaption>
+        </figure>
+        <h5>Как я проверяю страницу</h5>
+        <ol>
+          <li>Сохраняю файл и обновляю страницу.</li>
+          <li>Проверяю текст и переходы по ссылкам.</li>
+          <li>Открываю страницу на узком экране.</li>
+        </ol>
+        <details>
+          <summary>Пример ссылки</summary>
+          <h6>Переход на главную</h6>
+          <pre><code>&lt;a href="index.html"&gt;Главная&lt;/a&gt;</code></pre>
+        </details>
+      </article>
+    </section>
+    <section>
+      <h2>Пример учебного дня</h2>
+      <table>
+        <caption>Планы на день</caption>
+        <colgroup><col><col></colgroup>
+        <thead>
+          <tr><th scope="col">Время</th><th scope="col">Занятие</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><time datetime="9:30">9:30</time></td><td>Лекция</td></tr>
+          <tr><td><time datetime="11:10">11:10</time></td><td>Семинар</td></tr>
+          <tr><td><time datetime="20:00">20:00</time></td><td>Делаю домашнее задание</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">Всего</th><td><data value="3">3 задачи</data></td></tr>
+        </tfoot>
+      </table>
+      <h3>Что помогает в учёбе</h3>
+      <ul>
+        <li>Записывать вопросы по новой теме.</li>
+        <li>Практиковаться сначала на небольших примерах.</li>
+        <li>Оставлять время на отдых.</li>
+      </ul>
+    </section>
+    <aside>
+      <h2>Полезные понятия</h2>
+      <dl>
+        <dt>HTML</dt><dd>Язык разметки, который описывает структуру страницы.</dd>
+        <dt>CSS</dt><dd>Язык стилей, который отвечает за оформление страницы.</dd>
+      </dl>
+    </aside>
   </main>
-  <footer></footer>
+  <hr>
+  <footer>
+    <p><a href="feedback.html">Оставить отзыв</a> · <a href="#top">Наверх</a></p>
+  </footer>
 </body>
 </html>
